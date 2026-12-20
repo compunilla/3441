@@ -1,129 +1,67 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.ibb.co/m52mt4N1/Ty-C-Sports.png" group-title="Deportes",TyC Sports
-http://45.186.254.75:8000/play/a08n/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports Internacional
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Deportes",TNT Sports
-http://192.141.98.91:8000/play/a1ya/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Deportes",TNT Sports Premium
-http://205.235.6.29:8000/play/a104/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN HD
-http://190.61.101.11:7050/play/a09k/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN 2 HD
-http://190.61.101.11:7050/play/a05c/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN 3 SD
-http://190.60.60.114:8000/play/a03w/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN 4 HD
-http://190.61.101.11:7050/play/a08p/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN 5 HD
-http://190.61.101.11:7050/play/a06j/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN 6 HD
-http://190.61.101.11:7050/play/a05e/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN 7 HD
-http://45.5.57.58:8000/play/a076/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN Premium HD
-http://45.172.218.130:8000/play/a17a/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN Peru
-http://38.52.200.209:8000/play/a08y/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes | ESPN",ESPN CO
-http://181.205.130.194:4000/play/a08n
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes | FOX Sports",FOX Sports
-http://190.61.101.11:7050/play/a08t/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes | FOX Sports",FOX Sports 2
-http://190.61.101.11:7050/play/a08v/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes | FOX Sports",FOX Sports 3
-http://181.115.239.66:8000/play/a012/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes | FOX Sports",FOX + Premier Liga
-http://190.61.101.11:7050/play/a08w/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes | FOX Sports",FOX Sport Premium
-http://190.61.101.11:7050/play/a08u/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes | DSports",DSports
-http://38.252.208.34:40000/play/a0at/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes | DSports",DSports 2
-http://201.240.104.137:8000/play/dtv2/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes | DSports",DSports +
-http://201.240.104.137:8000/play/dtvmas/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes | Win Sports",Win Sports HD
-http://181.78.4.253:11003/play/a0av/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Deportes | Win Sports",Win+ HD
-http://186.148.184.22:8000/play/a0ih/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Deportes | Movistar",Movistar Deportes
-http://190.108.83.69:8000/play/a07o/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/qRkxSrkG/768px-DAZN-La-Liga-logo-svg.png" group-title="Deportes | DAZN",DAZN HD
-http://200.50.155.180:8010/play/DAZN/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/qRkxSrkG/768px-DAZN-La-Liga-logo-svg.png" group-title="Deportes | DAZN",DAZN La Liga HD
-http://200.115.120.1:8000/play/ca081/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="Deportes | DAZN",DAZN F1
-http://166.1.69.254:8000/play/a0p3/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Noticias",Telefe Rosario HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://rosario.mitelefe.com/telefe-rosario-en-vivo
-https://www.dailymotion.com/video/xaekt76
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Noticias",Telefe Salta HD
-https://canal11saltatv.unpocodeawita.workers.dev/
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Noticias",Telefe Internacional SD
-http://190.60.60.114:8000/play/a00r/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" group-title="Noticias",America TV
-https://www.youtube.com/watch?v=zcWXboTnous
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Noticias",El Nueve HD
-http://15.204.246.24:8080/elnueveHD/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Noticias",El Trece SD
-http://190.108.83.69:8000/play/a01d/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Noticias",Net TV HD
-https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="Noticias",TN HD
-https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="Argentina",Canal 2 Misiones
-https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/bd2afET.png" group-title="Argentina",Canal 3 Las Heras
-https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Argentina",Canal 3 Rio Turbio
-https://kick.com/canaltres
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="Argentina",Misiones Cuatro
-https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/qB6I274.png" group-title="Argentina",Canal 4 Jujuy
-https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/VwUiSVF.png" group-title="Argentina",Canal 5 Pico Truncado
-https://stream.arcast.com.ar/canal5picotruncado/canal5picotruncado/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="Argentina",5TV Corrientes
-http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png" group-title="Argentina",Canal 7 Neuquén
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://www.c7neuquen.com.ar/
-https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/iJMH0UK.png" group-title="Argentina",Canal 7 Santiago del Estero
-https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/K0jk8p4.png" group-title="Argentina",Canal 7 Jujuy
-https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JUtAzg4.png" group-title="Argentina",Canal 9 Tele Vida Mendoza HD
-https://unlimited1-saopaulo.dps.live/televidaar/livestream1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jX0lqy3.png" group-title="Argentina",Canal 9 Multivision Federal
-https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Argentina",Canal 9 Chabas
-https://kick.com/canal9chabas
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PmFBL7x.png" group-title="Argentina",Lapacho Canal 11 Formosa
-https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yYExcq1.jpg" group-title="Argentina",Canal 11 de la Costa
-https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/VYcTRbd.png" group-title="Argentina",Canal 12 Puerto Madryn
-https://nd106.republicaservers.com/hls/c7827/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="Argentina",Canal 21 Posadas
-https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Argentina",Argentinisima Satelital SD
-https://stream1.sersat.com/hls/argentinisima.m3u8
-#EXTINF:-1 tvg-logo="https://t5satelital.com/wp-content/uploads/2023/09/T5-Satelital-en-vivo-Online.png" group-title="Argentina",T5 Satelital
-https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg" group-title="Argentina",Uniteve Villa Maria
-https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Argentina",LAMIL35
-https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina",Ciudad Magazine HD
-http://200.50.155.180:8010/play/a0h26/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PjlAB6x.jpg" group-title="Argentina",Telecreativa Lanus
-https://panel.host-live.com:19360/8012/8012.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",Tele Posadas
-https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QIGSf4L.png" group-title="Argentina",Litus TV
-https://edge.enhdtv.com/litustv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Argentina",CineAR HD
-http://181.232.188.21:8282/play/a05i/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AR | TYC SPORTS" tvg-logo="http://redworld.pro:8880/images/c5509c4b9b2f0749da4aed3a5ae3d7c3.png" group-title="⭐️ Deporte Argentina",AR | TYC SPORTS
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/327918
+#EXTINF:-1 tvg-id="" tvg-name="AR | F0X $PORTS 1" tvg-logo="http://redworld.pro:8880/images/6dc7503c4fbdb327b24ffc5318ae0f7a.png" group-title="⭐️ Deporte Argentina",AR | F0X $PORTS 1
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/328108
+#EXTINF:-1 tvg-id="" tvg-name="AR | F0X $PORTS 2" tvg-logo="http://redworld.pro:8880/images/4e30238679427cf61979378dc815f0ae.png" group-title="⭐️ Deporte Argentina",AR | F0X $PORTS 2
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/328109
+#EXTINF:-1 tvg-id="" tvg-name="AR | F0X $PORTS 3" tvg-logo="http://redworld.pro:8880/images/777b383eea161b73957a45bcc559efb9.png" group-title="⭐️ Deporte Argentina",AR | F0X $PORTS 3
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/328110
+#EXTINF:-1 tvg-id="" tvg-name="AR | F0X $PORTS PREMIUM" tvg-logo="http://redworld.pro:8880/images/65d1b536a5c2eb33ca65344adeabdfba.png" group-title="⭐️ Deporte Argentina",AR | F0X $PORTS PREMIUM
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/328111
+#EXTINF:-1 tvg-id="ESPN.pe" tvg-name="AR | $ŠPN-1" tvg-logo="http://redworld.pro:8880/images/669465c0bb8b14bd996ebeb2e1b3d0da.png" group-title="⭐️ Deporte Argentina",AR | $ŠPN
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/327914
+#EXTINF:-1 tvg-id="" tvg-name="AR | $ŠPN PR3MIUM Opc 2" tvg-logo="http://redworld.pro:8880/images/669465c0bb8b14bd996ebeb2e1b3d0da.png" group-title="⭐️ Deporte Argentina",AR | $ŠPN PR3MIUM
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/377719
+#EXTINF:-1 tvg-id="" tvg-name="TN NOTICIAS" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",TN NOTICIAS
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490437
+#EXTINF:-1 tvg-id="" tvg-name="ARG | CANAL 26 HD" tvg-logo="http://redworld.pro:8880/images/810cc28538dad9335756506f03410daa.jpg" group-title="⭐️ Argentina",ARG | CANAL 26 HD
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490438
+#EXTINF:-1 tvg-id="" tvg-name="ARG | TELEFE" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | TELEFE
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490439
+#EXTINF:-1 tvg-id="" tvg-name="ARG | 13 EL TRECE OPC. A" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | 13 EL TRECE OPC. A
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490440
+#EXTINF:-1 tvg-id="" tvg-name="ARG | 13 El Trece" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | 13 El Trece
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490441
+#EXTINF:-1 tvg-id="" tvg-name="ARG | 13 El Trece" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | 13 El Trece
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490442
+#EXTINF:-1 tvg-id="" tvg-name="ARG: A24" tvg-logo="http://redworld.pro:8880/images/b58b7fa78b3287771d8164b37a9ee036.png" group-title="⭐️ Argentina",ARG: A24
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490446
+#EXTINF:-1 tvg-id="" tvg-name="ARG | C5N SD" tvg-logo="http://redworld.pro:8880/images/df2eed166b86863330578feebd4315a0.png" group-title="⭐️ Argentina",ARG | C5N SD
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490448
+#EXTINF:-1 tvg-id="" tvg-name="ARG | TELEFE HD" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | TELEFE HD
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490451
+#EXTINF:-1 tvg-id="" tvg-name="CRONICA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWWMmcZCQ5tr1Wv90_JiMagFY_0XjSp1Un3g596k6BiQ&s" group-title="⭐️ Argentina",CRONICA
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490452
+#EXTINF:-1 tvg-id="" tvg-name="CIUDAD MAGAZINE" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a8/Ciudadmagazine-logonuevo.png/revision/latest?cb=20210525001116&path-prefix=es" group-title="⭐️ Argentina",CIUDAD MAGAZINE
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490453
+#EXTINF:-1 tvg-id="" tvg-name="TN Noticias" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",TN Noticias
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490454
+#EXTINF:-1 tvg-id="" tvg-name="ARG | TV Publica FHD" tvg-logo="http://redworld.pro:8880/images/e18523361e24e6508919b799b7e0a144.png" group-title="⭐️ Argentina",ARG | TV Publica FHD
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490455
+#EXTINF:-1 tvg-id="" tvg-name="ARG | TV Publica" tvg-logo="http://redworld.pro:8880/images/e18523361e24e6508919b799b7e0a144.png" group-title="⭐️ Argentina",ARG | TV Publica
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490456
+#EXTINF:-1 tvg-id="" tvg-name="ARG | NET TV" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | NET TV
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490459
+#EXTINF:-1 tvg-id="" tvg-name="ARG | El Nueve  HD" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | El Nueve  HD
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490460
+#EXTINF:-1 tvg-id="" tvg-name="ARG | Cine AR" tvg-logo="http://redworld.pro:8880/images/9886b06ab7ad16606fa6213688d32688.png" group-title="⭐️ Argentina",ARG | Cine AR
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490461
+#EXTINF:-1 tvg-id="" tvg-name="ARG | Volver" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | Volver
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490462
+#EXTINF:-1 tvg-id="" tvg-name="ARG | America" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | America
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490463
+#EXTINF:-1 tvg-id="" tvg-name="ARG | A24" tvg-logo="http://redworld.pro:8880/images/8ac7ad5064fb474a705b93f74e1a358b.png" group-title="⭐️ Argentina",ARG | A24
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490464
+#EXTINF:-1 tvg-id="" tvg-name="AR | LA NACION" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kqtZB_6WG36RuIrX7Npa_XgoeV-KK74HcQ7m9xWQcKI7E=s900-c-k-c0x00ffffff-no-rj" group-title="⭐️ Argentina",AR | LA NACION
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490466
+#EXTINF:-1 tvg-id="" tvg-name="CANAL A24" tvg-logo="http://redworld.pro:8880/images/b58b7fa78b3287771d8164b37a9ee036.png" group-title="⭐️ Argentina",CANAL A24
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490467
+#EXTINF:-1 tvg-id="" tvg-name="ARG | EL NUEVE HD" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",ARG | EL NUEVE HD
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490472
+#EXTINF:-1 tvg-id="" tvg-name="ARG | CRONICA TV" tvg-logo="http://redworld.pro:8880/images/e6d86f0dd1f02038b3dd1311ed5f7639.jpeg" group-title="⭐️ Argentina",ARG | CRONICA TV
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490473
+#EXTINF:-1 tvg-id="" tvg-name="ARG CANAL 7 SALTA" tvg-logo="http://redworld.pro:8880/images/de8c3a2221c2a52944a9fecb8b805edd.jpeg" group-title="⭐️ Argentina",ARG CANAL 7 SALTA
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490476
+#EXTINF:-1 tvg-id="" tvg-name="AR | Multivision" tvg-logo="http://redworld.pro:8880/images/78805a221a988e79ef3f42d7c5bfd418.png" group-title="⭐️ Argentina",AR | Multivision
+http://superxlatino.com:8880/Melon55/mR5PPYQykCAj/490477
