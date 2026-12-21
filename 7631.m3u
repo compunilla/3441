@@ -36,12 +36,6 @@ http://205.235.6.29:8000/play/a0zd/index.m3u8?hls
 
 #-----------------NOTICIAS-----------------
 
-#EXTINF:-1 tvg-id="Telefe.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Noticias",Telefe
-http://181.224.255.210:8001/play/a0q5
-
-#EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Noticias",Telefe Internacional
-http://200.115.120.1:8000/play/ca016/index.m3u8
-
 #EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="Noticias",TN HD
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
@@ -51,6 +45,19 @@ https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="C5N.ar@SD" tvg-logo="https://i.imgur.com/5ZNZYjO.png" group-title="Noticias",C5N
 http://200.50.155.180:8010/play/a0h22/index.m3u8
+
+#EXTINF:-1 tvg-id="Telefe.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Noticias",Telefe
+http://181.224.255.210:8001/play/a0q5
+
+#EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Noticias",Telefe Internacional
+http://200.115.120.1:8000/play/ca016/index.m3u8
+
+#EXTINF:-1 tvg-id="ElTrece.ar@SD" tvg-logo="https://i.imgur.com/TrgBAdA.png" http-referrer="https://vodgc.net" group-title="Noticias",El Trece
+#EXTVLCOPT:http-referrer=https://vodgc.net
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+
+#EXTINF:-1 tvg-id="ElTreceInternacionalLatinAmerica.ar@SD" tvg-logo="https://i.imgur.com/Vo6prbh.png" group-title="Noticias",El Trece Internacional
+https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
 
 #EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Noticias",Ciudad Magazine HD
 http://200.50.155.180:8010/play/a0h26/index.m3u8
