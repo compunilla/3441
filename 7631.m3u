@@ -1,6 +1,9 @@
 #EXTM3U
 #-----------------DEPORTES-----------------
 
+#EXTINF:-1 tvg-id="ESPNPremium.ar@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN Premium HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN Premium
 http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
 
@@ -22,8 +25,8 @@ http://192.141.98.91:8000/play/a1ya/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Deportes",TNT Sports Premium
 http://205.235.6.29:8000/play/a104/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="TyCSports.gt" group-title="Deportes" tvg-logo="https://i.ibb.co/m52mt4N1/Ty-C-Sports.png",TyC Sports
-http://45.186.254.75:8000/play/a08n/index.m3u8
+#EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TyCSports.gt" group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",TyC Sports (Internacional)
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
@@ -32,6 +35,12 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 http://205.235.6.29:8000/play/a0zd/index.m3u8?hls
 
 #-----------------NOTICIAS-----------------
+
+#EXTINF:-1 tvg-id="Telefe.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Noticias",Telefe
+http://181.224.255.210:8001/play/a0q5
+
+#EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Noticias",Telefe Internacional
+http://200.115.120.1:8000/play/ca016/index.m3u8
 
 #EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="Noticias",TN HD
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
@@ -51,9 +60,6 @@ https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Noticias",El Trece
 http://200.7.99.59:8000/play/a0gm/index.m3u8
-
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Noticias",Telefe
-http://190.60.60.114:8000/play/a00r/index.m3u8
 
 #EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Noticias",CineAR
 http://200.50.155.180:8010/play/a0h12/index.m3u8
