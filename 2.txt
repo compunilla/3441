@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/compunilla/3441/refs/heads/main/7631.m3u
+http://108.175.13.7/playlist.m3u
